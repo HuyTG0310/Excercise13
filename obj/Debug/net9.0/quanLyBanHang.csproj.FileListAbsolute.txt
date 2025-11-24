@@ -1,0 +1,14 @@
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\bin\Debug\net9.0\quanLyBanHang.exe
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\bin\Debug\net9.0\quanLyBanHang.deps.json
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\bin\Debug\net9.0\quanLyBanHang.runtimeconfig.json
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\bin\Debug\net9.0\quanLyBanHang.dll
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\bin\Debug\net9.0\quanLyBanHang.pdb
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.AssemblyInfoInputs.cache
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.AssemblyInfo.cs
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.csproj.CoreCompileInputs.cache
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.dll
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\refint\quanLyBanHang.dll
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.pdb
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\quanLyBanHang.genruntimeconfig.cache
+D:\DotNetCyberSoft\Buổi 13\excercise\quanLyBanHang\obj\Debug\net9.0\ref\quanLyBanHang.dll
